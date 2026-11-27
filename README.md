@@ -56,7 +56,6 @@ Re-Search Book centralizes study materials into one organized web interface, all
 - State management for filtering logic
 - Search implementation using array methods
 - Structuring educational content
-- Handling static PDF resources in web apps
 
 ---
 
@@ -66,7 +65,6 @@ Re-Search Book centralizes study materials into one organized web interface, all
 - Add admin panel for uploading new resources
 - Add authentication for restricted content
 - Add bookmarking & favorites feature
-
 
 ---
 
