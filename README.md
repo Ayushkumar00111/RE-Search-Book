@@ -34,7 +34,6 @@ Re-Search Book centralizes study materials into one organized web interface, all
 - 📄 Direct PDF resource access
 - 📱 Fully responsive UI (Mobile + Desktop)
 - ⚡ Fast content rendering
-- 🎯 Clean and minimal academic interface
 
 ---
 
